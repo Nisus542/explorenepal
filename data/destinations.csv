@@ -1,0 +1,47 @@
+id,name,province,category,activities,best_season,budget,difficulty,altitude_m,description
+1,Pokhara,Gandaki,lake city adventure,paragliding boating trekking base zip-lining,autumn spring,medium,easy,822,"Lakeside city beneath the Annapurna range with Phewa Lake, World Peace Pagoda and adventure sports."
+2,Kathmandu Durbar Square,Bagmati,heritage culture,temples architecture photography sightseeing,autumn spring,low,easy,1400,"UNESCO World Heritage palace square with Newar architecture, Kumari Ghar and living traditions."
+3,Bhaktapur,Bagmati,heritage culture,pottery workshops sightseeing food photography,autumn spring,low,easy,1401,"Medieval Newar city known for Nyatapola temple, pottery square and juju dhau curd."
+4,Patan Durbar Square,Bagmati,heritage culture,museum temples crafts sightseeing,autumn spring,low,easy,1330,"City of fine arts with Krishna Mandir, metalwork craftsmen and Patan Museum."
+5,Swayambhunath,Bagmati,religious heritage,stupa pilgrimage views monkeys photography,autumn spring winter,low,easy,1420,"Ancient hilltop Buddhist stupa overlooking Kathmandu valley, also called Monkey Temple."
+6,Boudhanath Stupa,Bagmati,religious heritage,pilgrimage meditation kora tibetan food,autumn spring winter,low,easy,1400,One of the largest stupas in the world and centre of Tibetan Buddhism in Nepal.
+7,Pashupatinath Temple,Bagmati,religious heritage,pilgrimage rituals sightseeing aarti,all year,low,easy,1300,"Sacred Hindu temple complex on the Bagmati river, UNESCO World Heritage site."
+8,Nagarkot,Bagmati,hill station viewpoint,sunrise views hiking photography,autumn winter,medium,easy,2175,Hill resort east of Kathmandu famous for sunrise views of the Himalayan range.
+9,Chitwan National Park,Bagmati,wildlife nature jungle,jungle safari rhino spotting bird watching elephant canoe tharu culture,winter spring,medium,easy,150,"Lowland jungle park home to one-horned rhinoceros, Bengal tigers and over 500 bird species."
+10,Lumbini,Lumbini,religious heritage pilgrimage,meditation monasteries pilgrimage cycling,autumn winter spring,low,easy,150,Birthplace of Lord Buddha with Maya Devi Temple and an international monastic zone.
+11,Bardiya National Park,Lumbini,wildlife nature jungle,tiger tracking safari bird watching river dolphin,winter spring,medium,easy,150,"Quiet wilderness in western Terai, excellent for tiger and wild elephant sightings."
+12,Everest Base Camp,Koshi,trekking mountain adventure,trekking acclimatisation sherpa culture views camping,spring autumn,high,hard,5364,Iconic trek to the foot of Mount Everest through Namche Bazaar and Tengboche monastery.
+13,Annapurna Base Camp,Gandaki,trekking mountain adventure,trekking hot springs views tea houses,spring autumn,medium,moderate,4130,Amphitheatre of peaks reached through rhododendron forests and Gurung villages.
+14,Annapurna Circuit,Gandaki,trekking mountain adventure,trekking high pass thorong la culture views,spring autumn,medium,hard,5416,Classic long-distance trek crossing Thorong La pass with huge variety of landscapes.
+15,Poon Hill,Gandaki,trekking viewpoint mountain,short trek sunrise views rhododendron village stay,spring autumn,low,easy,3210,Short beginner-friendly trek famed for sunrise over Dhaulagiri and Annapurna ranges.
+16,Langtang Valley,Bagmati,trekking mountain adventure,trekking tamang culture cheese views,spring autumn,medium,moderate,3870,Valley trek close to Kathmandu with Tamang villages and Kyanjin Gompa.
+17,Gosaikunda,Bagmati,trekking lake religious,trekking holy lake pilgrimage views,summer autumn,medium,moderate,4380,High-altitude sacred lake trek visited by Hindu pilgrims during Janai Purnima.
+18,Manaslu Circuit,Gandaki,trekking mountain remote,trekking remote tibetan culture high pass permit,spring autumn,high,hard,5160,Restricted-area circuit around the eighth highest peak with fewer crowds.
+19,Upper Mustang,Gandaki,trekking culture remote desert,trekking tibetan culture caves monasteries permit,spring summer autumn,high,moderate,3840,"Former Kingdom of Lo, a rain-shadow desert with walled Lo Manthang and ancient caves."
+20,Muktinath,Gandaki,religious pilgrimage mountain,pilgrimage jeep ride temple views,spring autumn,medium,moderate,3710,"Sacred site for Hindus and Buddhists in the Mustang region, with eternal flame."
+21,Rara Lake,Karnali,lake nature remote,camping hiking boating bird watching,spring summer autumn,medium,moderate,2990,"Nepal's largest lake in Rara National Park, surrounded by pine forests and snow peaks."
+22,Phoksundo Lake,Karnali,lake nature remote trekking,trekking camping dolpo culture,summer autumn,high,hard,3612,"Deep turquoise alpine lake in Shey Phoksundo National Park, gateway to Dolpo."
+23,Bandipur,Gandaki,heritage hill station village,village walks caves sightseeing newar culture,autumn winter spring,low,easy,1030,Preserved Newar hill town with car-free bazaar and Siddha Cave nearby.
+24,Gorkha,Gandaki,heritage history hill,palace sightseeing history hiking,autumn spring,low,easy,1135,Historic seat of the Shah dynasty with Gorkha Durbar and Gorakhnath cave.
+25,Tansen,Lumbini,heritage hill village,dhaka weaving sightseeing sunrise views,autumn winter spring,low,easy,1370,"Hill town in Palpa famed for dhaka fabric, Srinagar Hill and Magar and Newar culture."
+26,Janakpur,Madhesh,religious heritage culture,pilgrimage temples mithila art festivals,winter spring,low,easy,74,Birthplace of Sita with Janaki Mandir and vibrant Mithila painting traditions.
+27,Ilam,Koshi,tea hills nature,tea garden walks hiking sunrise views,spring autumn,low,easy,1200,Tea-growing hill district with rolling plantations and Kanyam and Antu Danda viewpoints.
+28,Kanyam,Koshi,tea hills nature,tea gardens sunrise walks village homestay,spring autumn,low,easy,1600,Quiet tea estate village near the Indian border known for sunrise and fog valleys.
+29,Namche Bazaar,Koshi,mountain sherpa culture,acclimatisation museum views shopping bakery,spring autumn,high,moderate,3440,Sherpa trading hub and gateway to Everest region with views of Ama Dablam.
+30,Tengboche Monastery,Koshi,religious mountain culture,monastery visit trekking views meditation,spring autumn,high,moderate,3867,Largest gompa in the Khumbu region set against Everest and Ama Dablam.
+31,Ghandruk,Gandaki,village culture trekking,homestay gurung culture views short trek,spring autumn,low,easy,1940,"Large Gurung village with stone houses, museum and stunning Annapurna South views."
+32,Begnas Lake,Gandaki,lake nature relax,boating fishing village stay cycling,autumn winter spring,low,easy,650,"Peaceful lake near Pokhara, quieter than Phewa with lakeside resorts and fishing."
+33,Dhulikhel,Bagmati,hill station viewpoint heritage,sunrise views temples hiking newar culture,autumn winter spring,low,easy,1550,Charming Newar town with Himalayan sunrise views and Namobuddha pilgrimage route.
+34,Namobuddha,Bagmati,religious hill heritage,pilgrimage monastery hiking views,autumn winter spring,low,easy,1750,Buddhist pilgrimage site tied to the Jataka story of a prince feeding a tigress.
+35,Sagarmatha National Park,Koshi,wildlife mountain nature,trekking wildlife himalayan tahr views sherpa culture,spring autumn,high,hard,3500,"UNESCO World Heritage park containing Mount Everest, Sherpa villages and alpine wildlife."
+36,Koshi Tappu Wildlife Reserve,Koshi,wildlife nature birdwatching,bird watching wild buffalo boating safari,winter spring,low,easy,75,"Wetland reserve that is Nepal's best birding site, home to rare wild water buffalo."
+37,Shuklaphanta National Park,Sudurpashchim,wildlife nature grassland,safari swamp deer bird watching jeep,winter spring,medium,easy,100,Far-western grassland park holding the largest herds of swamp deer in the world.
+38,Khaptad National Park,Sudurpashchim,nature religious hiking,hiking pilgrimage meadows herbs camping,spring summer autumn,medium,moderate,3050,"Remote highland plateau with meadows, forest and the hermitage of Khaptad Baba."
+39,Rolpa Jaljala,Lumbini,hiking nature village,hiking village culture views,spring autumn,low,moderate,3500,Western hill trek through Magar villages and high meadows.
+40,Tilicho Lake,Gandaki,trekking lake mountain adventure,trekking high altitude camping views,spring autumn,medium,hard,4919,"One of the highest lakes in the world, reached via a challenging Annapurna side trek."
+41,Kalinchowk Bhagwati,Bagmati,religious snow hill,pilgrimage snow cable car views,winter spring,medium,moderate,3842,Hilltop temple popular for pilgrimage and winter snow with cable car access.
+42,Sarangkot,Gandaki,viewpoint adventure,paragliding sunrise views hiking,autumn winter spring,medium,easy,1600,Famous hilltop above Pokhara for paragliding launch and sunrise view of Machhapuchhre.
+43,Mahendra Cave Pokhara,Gandaki,nature caves,caving walking sightseeing,autumn winter spring,low,easy,1000,"Limestone cave and bat cave near Pokhara, easy short excursion."
+44,Biratnagar,Koshi,city culture heritage,market shopping food temples,winter spring,low,easy,72,Eastern Terai's industrial city with markets and Hindu and Buddhist cultural sites.
+45,Nepalgunj,Lumbini,city culture gateway,bardiya gateway food temples,winter spring,low,easy,150,Western Terai gateway for Bardiya and Rara journeys with Bageshwari Temple.
+46,Hetauda,Bagmati,city nature,chure hills hiking cave visit local food,autumn winter spring,low,easy,474,Gateway city to the Churia hills with forests and local Tharu communities.
